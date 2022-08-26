@@ -1,0 +1,31 @@
+# LAMP
+Level Arranging Metroid (2) Program
+
+This Wiki will explain the process from creating a new project to compiling your finished hack.
+If you are more interested in the workings of Metroid II: Return of Samus in general you should read its Wiki page on [Metroid Construction](https://wiki.metroidconstruction.com/doku.php?id=return_of_samus).
+
+## About LAMP
+LAMP is a tool for editing the 1991 released GameBoy game Metroid II: Return of Samus.
+LAMP gives the user the ability to change many aspects of the game, like the screen layout or contents.
+Currently LAMP is still in beta and missing quite a few important features, yet still usable enough to create a full
+ROMhack of the game!
+
+## Features
+Current LAMP features are:
+* Creation of new hack project and its required files
+* Viewing of tilesets and their metatile arrangements
+* Screen and area views
+* Reused screen highlighting
+* Tile editing
+* Screen editing
+* Transition editing
+* Object editing
+* ROM compilation
+
+## Guides
+* Creating a new project
+* The User Interface
+* Editing a screen
+* Editing an object
+* Editing a transition
+* Compiling the project
