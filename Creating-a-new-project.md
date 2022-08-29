@@ -34,7 +34,7 @@ The program may display the warning:
 
 ![](https://i.imgur.com/Gk2DxQE.png)
 
-For that warning see [Selecting the ROM]!
+For that warning see [Selecting the ROM](https://github.com/ConConner/LAMP/wiki/Creating-a-new-project#selecting-the-rom)!
 
 # Saving a Project
 Select `File > Save Project`. LAMP will save the current changes of your Project to the same directory as the project is loaded from!
