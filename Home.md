@@ -22,7 +22,7 @@ Current LAMP features are:
 * Object editing
 * ROM compilation
 
-## Guides
+# Guides
 * [Creating a new Project](https://github.com/ConConner/LAMP/wiki/Creating-a-new-project)
 * The User Interface
 * Editing a screen
