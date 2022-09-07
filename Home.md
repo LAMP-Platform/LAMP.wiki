@@ -30,5 +30,5 @@ Current LAMP features are:
 * Editing a transition
 * Compiling the project
 
-#Other
+# Other
 * Technical Documentation
