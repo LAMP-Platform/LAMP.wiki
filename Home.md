@@ -31,4 +31,5 @@ Current LAMP features are:
 * Compiling the project
 
 # Other
+* [Metroid II: Return of Samus Wiki](https://wiki.metroidconstruction.com/doku.php?id=return_of_samus)
 * Technical Documentation
