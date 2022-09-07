@@ -29,3 +29,6 @@ Current LAMP features are:
 * Editing an object
 * Editing a transition
 * Compiling the project
+
+#Other
+* Technical Documentation
