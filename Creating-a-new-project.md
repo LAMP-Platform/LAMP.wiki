@@ -19,6 +19,8 @@ This window can also be found under `Options > Program Settings`.
 
 ![](https://i.imgur.com/xs8LDHb.png)
 
+For more info on the Program Settings see [Settings](https://github.com/ConConner/LAMP/wiki/Settings#program-settings).
+
 It is reccommended that you choose a path to an unmodified ROM. While the editor should be able to load most of the current ROMHacks available for Metroid 2, it is uncertain if that will change with future releases. If a particular ROMHack moves any location of data, then the hack will not be loadeable.
 An unmodified Metroid 2: Return of Samus ROM should have the following Checksum: `SHA1: 74A2FAD86B9A4C013149B1E214BC4600EFB1066D`!
 
