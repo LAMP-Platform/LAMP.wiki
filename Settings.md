@@ -27,3 +27,15 @@ When adressing specific memory locations the Editor allows you to choose which d
 - "Use direct Offsets" will show a direct offset as if the banks are all laid out after each other. Example `229BC`.
 
 **IMPORTANT**: Both the HEX Indicator and the Offset Style are purely for the visual representation from the Editor. It does not matter what indicator you use for HEX numbers. **Every** number will be interpreted as hexadecimal. If two numbers get seperated by a comma it will be interpreted as `Bank, Offset` (Note: Not every input field allows for Banks. Usually this happens when you input something like a damage value and not a memory location!). After applying the change or reloading the window the values will automatically be formatted to the chosen preference.
+
+# Project Settings
+
+Unlike the Program Settings, the Project Settings are individual to each project and get saved in the `ProjectName.m2` file.
+
+## The Window
+Opening the Project Settings will show this window
+
+![](https://i.imgur.com/xoOlAya.png)
+
+### Compiling
+Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking this option optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, the game will not load the objects correctly unless a HEX Tweak is applied that changes the way objects get loaded a bit. 
