@@ -26,7 +26,7 @@ Current LAMP features are:
 * [Creating a new Project](https://github.com/ConConner/LAMP/wiki/Creating-a-new-project)
 * [The User Interface](https://github.com/ConConner/LAMP/wiki/User-Interface)
 * [Editing a screen](https://github.com/ConConner/LAMP/wiki/Screen-Settings)
-* Editing an object
+* [Editing an object](https://github.com/ConConner/LAMP/wiki/Objects)
 * Editing a transition
 * Compiling the project
 
