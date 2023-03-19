@@ -18,7 +18,7 @@ As with a lot of ROM Hacking tools, LAMP will display most of it's numbers in [H
 It is common to denote a Hexadecimal (HEX) number with a pre- or suffix. With the HEX Indicator setting LAMP allows you to choose one of the three most common HEX indicators or none at all if preferred. Having no HEX indicator allows for more visual space for numbers but may lead to confusion between HEX and DEC numbers.
 
 ### Offset Style
-Because of the Game Boy's hardware design, all ROM data must have addresses between 0x0000 and 0x7FFF. To allow for more data being reached, Metroid 2 uses a [Memory Bank Controller](https://b13rg.github.io/Gameboy-Bank-Switching/), which hardcodes bank 0 to the address range of 0x0000 to 0x3FFF (so it is always loaded), and allows another bank to be swapped into the address range of 0x4000 to 0x7FFF. A bank can be thought of as a big bundle of data that can be swapped in and out.
+Because of the Game Boy's hardware design, all ROM data must have addresses between `0x0000` and `0x7FFF`. To allow for more data being reached, Metroid 2 uses a [Memory Bank Controller](https://b13rg.github.io/Gameboy-Bank-Switching/), which hardcodes bank 0 to the address range of `0x0000` to `0x3FFF` (so it is always loaded), and allows another bank to be swapped into the address range of `0x4000` to `0x7FFF`. A bank can be thought of as a big bundle of data that can be swapped in and out.
 
 When adressing specific memory locations the Editor allows you to choose which display style you prefer:
 
