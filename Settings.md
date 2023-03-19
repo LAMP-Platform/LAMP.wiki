@@ -4,7 +4,6 @@ The Program Settings are universal to LAMP. The Program Settings are applied in 
 
 Program Settings are saved under `C:\Users\User\AppData\Local\LAMP`.
 
-## The Window
 Opening the Program Settings will show this window
 
 ![](https://i.imgur.com/LWAuisZ.png)
@@ -32,10 +31,12 @@ When adressing specific memory locations the Editor allows you to choose which d
 
 Unlike the Program Settings, the Project Settings are individual to each project and get saved in the `ProjectName.m2` file.
 
-## The Window
 Opening the Project Settings will show this window
 
 ![](https://i.imgur.com/xoOlAya.png)
 
 ### Compiling
-Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking this option optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, the game will not load the objects correctly unless a HEX Tweak is applied that changes the way objects get loaded a bit. 
+Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking this option optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, however, the game will not load the objects correctly unless a HEX Tweak is applied that changes the way objects get loaded a bit. 
+
+### Tileset Usage
+LAMP allows the user to define Tilesets. If "Use direct graphical Offsets if possible" is checked, the game will ignore the defined Tilesets and use a direct offsets to graphics instead. Given the circumstance you might also need to manually select the correct metatile table, collision table and solidity indices. Checking "Use Tilesets if possible" will make the editor try and replace all these direct offsets with a Tileset reference. Due to the program still being in development some memory offsets may not get replaced with a Tileset selector. Some windows need to be reopened to update the interface.
