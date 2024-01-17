@@ -1,5 +1,5 @@
 # The Header
-This page will explain all the buttons and options available in the LAMP editor.
+This page will explain all the buttons and options available in the main LAMP editor window.
 A lot of the interface will be inaccessible until a project gets loaded.
 
 A properly loaded project window should look similar to this
