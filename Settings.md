@@ -40,3 +40,6 @@ Metroid 2 stores objects in sets per screen. Due to the way it loads objects the
 
 ### Tileset Usage
 LAMP allows the user to define Tilesets. If "Use direct graphical Offsets if possible" is checked, the game will ignore the defined Tilesets and use a direct offsets to graphics instead. Given the circumstance you might also need to manually select the correct metatile table, collision table and solidity indices. Checking "Use Tilesets if possible" will make the editor try and replace all these direct offsets with a Tileset reference. Due to the program still being in development some memory offsets may not get replaced with a Tileset selector. Some windows need to be reopened to update the interface.
+
+### Project Specific ROM
+*TODO*
