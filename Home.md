@@ -12,7 +12,7 @@ ROMhack of the game! The contents in this Wiki will be primarily about the [nigh
 The nightly releases are more up to date and include a bunch of features, currently not available in the [stable release](https://github.com/LAMP-Platform/LAMP/releases).
 
 ## Features
-LAMP has but is not limited to these features:
+Some of the features LAMP includes are:
 * Creation of new hack project and its required files
 * Viewing of tilesets and their metatile arrangements
 * Screen and area views
