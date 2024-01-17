@@ -7,8 +7,8 @@ If, instead, you are interested in the inner workings of Metroid II: Return of S
 ## About LAMP
 LAMP is a tool for editing the 1991 released GameBoy game Metroid II: Return of Samus.
 LAMP gives the user the ability to modify almost any aspect of the game, like the screen layout, its contents, the objects on it or the transition off of it.
-Currently LAMP is still being developed and missing some features, yet still usable to create a full
-ROMhack of the game! The contents in this Wiki will be primarily about the [nightly release](https://nightly.link/LAMP-Platform/LAMP/workflows/publish-dev-build/main/LAMP-devbuild-x64.zip).  
+Currently LAMP is still being developed and missing some features, yet still usable to create [a full
+ROMhack of the game](https://metroidconstruction.com/hack.php?id=737)! The contents in this Wiki will be primarily about the [nightly release](https://nightly.link/LAMP-Platform/LAMP/workflows/publish-dev-build/main/LAMP-devbuild-x64.zip).  
 The nightly releases are more up to date and include a bunch of features, currently not available in the [stable release](https://github.com/LAMP-Platform/LAMP/releases).
 
 ## Features
