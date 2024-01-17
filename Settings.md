@@ -6,7 +6,7 @@ Program Settings are saved under `C:\Users\User\AppData\Local\LAMP`.
 
 Opening the Program Settings will show this window
 
-![](https://i.imgur.com/LWAuisZ.png)
+![](https://i.imgur.com/E5tDVZh.png)
 
 ### ROM Path
 LAMP does not do any modifications to your Metroid 2 ROM, it will compile all the changes from the project files into a new ROM. Because of this, it is only required to have one copy of a Metroid 2 ROM, rather than making a dedicated copy for each hack. `ROM Path` is the Path where LAMP will look for the Metroid 2: Return of Samus ROM.
@@ -33,7 +33,7 @@ Unlike the Program Settings, the Project Settings are individual to each project
 
 Opening the Project Settings will show this window
 
-![](https://i.imgur.com/xoOlAya.png)
+![](https://i.imgur.com/Ko0YmU5.png)
 
 ### Compiling
 Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking this option optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, however, the game will not load the objects correctly unless a HEX Tweak is applied that changes the way objects get loaded a bit. 
