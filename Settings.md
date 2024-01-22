@@ -17,8 +17,8 @@ It is reccommended that you choose a path to an unmodified ROM. If you want to c
 An unmodified Metroid 2: Return of Samus ROM should have the following Checksum: `SHA1: 74A2FAD86B9A4C013149B1E214BC4600EFB1066D`!
 
 ### HEX Indicator
-As with a lot of ROM Hacking tools, LAMP will display most of it's numbers in [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal).
-It is common to denote a Hexadecimal (HEX) number with a pre- or suffix. With the HEX Indicator setting LAMP allows you to choose one of the three most common HEX indicators or none at all if preferred. Having no HEX indicator allows for more visual space for numbers but may lead to confusion between HEX and DEC numbers.
+As with a lot of ROM Hacking tools, LAMP will display most of it's numbers in [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) (HEX).
+It is common to denote a HEX number with a pre- or suffix. With the HEX Indicator setting LAMP allows you to choose one of the three most common HEX indicators or none at all if preferred. Having no HEX indicator allows for more visual space for numbers but may lead to confusion between HEX and Decimal (DEC) numbers.
 
 ### Offset Style
 Because of the Game Boy's hardware design, all ROM data must have addresses between `0x0000` and `0x7FFF`. To allow for more data being reached, Metroid 2 uses a [Memory Bank Controller](https://b13rg.github.io/Gameboy-Bank-Switching/), which hardcodes bank 0 to the address range of `0x0000` to `0x3FFF` (so it is always loaded), and allows another bank to be swapped into the address range of `0x4000` to `0x7FFF`. A bank can be thought of as a big bundle of data that can be swapped in and out.
@@ -35,7 +35,7 @@ Since LAMP released there has been a [full disassembly of Metroid II: Return of 
 
 ![](https://i.imgur.com/lZaXFVI.png)
 
-This menu allows you to stop LAMP from compiling certain changes from the project files onto the final ROM. However, this obviously means that those changes will not be available in the final hack. If, for example, you already edited a lot of area data and do not want to keep that out of the hack, you should instead change the [[location it is compiled to|Settings#compiling]].
+This menu allows you to choose which changes LAMP will compile into the final ROM. However, this obviously means that those changes will not be available in the final hack. If, for example, you already edited a lot of area data and do not want to keep that out of the hack, you should instead change the [[location it is compiled to|Settings#compiling]].
 
 # Project Settings
 
@@ -48,6 +48,24 @@ Opening the Project Settings will show this window
 ### Project Specific ROM
 LAMP uses a vanilla Metroid II: Return of Samus ROM to compile it's changes onto. However, this comes with a drawback. Every change that is supposed to end up on the final ROM has to be made and exist within LAMP. This is not possible for certain things though. Especially when dealing with custom code, LAMP has no way of adding it to it's project files.  
 Therefore, under the Project Settings, you can find an input box for a path to a secondary Metroid II: Return of Samus ROM. To select a ROM, either paste the full path to it into the text box or click on the button next to it.  
+
+Alternatively, you can also input a relative path to the ROM. The root of the path will be the directory of your project file.  
+Example: Let this be the file layout of your system: 
+```
+M2 Hacking
+|_ M2RoS Disassembly
+   |_ SRC
+   |_ out
+      |_ M2RoS.gb
+   |...
+|_ MyFirst M2 Hack
+|_ Another Test Hack
+   |_ Custom
+   |_ Data
+   |_ AnotherTestHack.m2
+```  
+The relative path to the `M2RoS.gb` ROM would then be: `..\M2RoS Disassembly\out\M2RoS.gb`.
+
 As with everything in the Project Settings, this ROM will only be selected for the current project. If a ROM is selected, it will take precedence over the vanilla ROM defined in the [[Program Settings|Settings#ROM-path]] when LAMP is reading data directly from it or compiling the final ROM.
 
 ### Tileset Usage
