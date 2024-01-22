@@ -1,4 +1,4 @@
-# LAMP
+# LAMP ![](https://camo.githubusercontent.com/8722de2d2666f3dcd81c1dab50d44fe5d600843a2c2a06c3bac009d8204e2685/68747470733a2f2f692e696d6775722e636f6d2f4755364f57624a2e706e67)
 Level Arranging Metroid (2) Program
 
 This Wiki will explain the process from creating a new project to compiling your finished hack.
