@@ -19,6 +19,9 @@ Under the `Tools` button helpful tools for the hacking process can be found. `Da
  - **[[Data Viewer]]** is a tool that can directly read binary data from the ROM.
  - **[[Converter]]** is a HEX to DEC converter, which can also be docked to the main windowd under [[View|User-interface#view]].
 
+## Editors
+All the Editors that can be used in LAMP can also be found under the `Editors` button.
+
 ## View
 The `View` button will bring up 5 checkboxes: `Objects`, `Scroll Boundaries`, `Screen Outlines` and `Duplicate Screen Outlines` as well as `Converter`.
 Apart from `Converter`, each of these checkboxes toggles a specific part of the area view in the middle of the main editor window.
