@@ -17,7 +17,7 @@ To learn more about these buttons go to [Settings](https://github.com/ConConner/
 Under the `Tools` button helpful tools for the hacking process can be found. `Data Viewer` and `Converter`.
 
  - **[[Data Viewer]]** is a tool that can directly read binary data from the ROM.
- - **[[Converter]]** is a HEX to DEC converter, which can also be docked to the main windowd under [[View|User-interface#view]].
+ - **[[Converter]]** is a HEX to DEC converter, which can also be docked to the main window under [[View|Main-Window#view]].
 
 ## Editors
 All the Editors that can be used in LAMP can also be found under the `Editors` button.
