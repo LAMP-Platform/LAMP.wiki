@@ -43,7 +43,7 @@ Unlike the Program Settings, the Project Settings are individual to each project
 
 Opening the Project Settings will show this window
 
-![](https://i.imgur.com/Ko0YmU5.png)
+![](https://i.imgur.com/nwnXX6c.png)
 
 ### Project Specific ROM
 LAMP uses a vanilla Metroid II: Return of Samus ROM to compile it's changes onto. However, this comes with a drawback. Every change that is supposed to end up on the final ROM has to be made and exist within LAMP. This is not possible for certain things though. Especially when dealing with custom code, LAMP has no way of adding it to it's project files.  
@@ -53,25 +53,31 @@ Alternatively, you can also input a relative path to the ROM. The root of the pa
 Example: Let this be the file layout of your system: 
 ```
 M2 Hacking
-|_ M2RoS Disassembly
-   |_ SRC
-   |_ out
-      |_ M2RoS.gb
-   |...
-|_ MyFirst M2 Hack
-|_ Another Test Hack
-   |_ Custom
-   |_ Data
-   |_ AnotherTestHack.m2
+|_ M2RoS.gb
+|_ LAMP Projects
+   |_ My first M2 Hack
+   |_ Another Test Hack
 ```  
-The relative path to the `M2RoS.gb` ROM would then be: `..\M2RoS Disassembly\out\M2RoS.gb`.
+If the current open Project is 'My first M2 Hack' The relative path to the `M2RoS.gb` ROM would then be: `..\..\M2RoS.gb`.
 
-As with everything in the Project Settings, this ROM will only be selected for the current project. If a ROM is selected, it will take precedence over the vanilla ROM defined in the [[Program Settings|Settings#ROM-path]] when LAMP is reading data directly from it or compiling the final ROM.
+As with everything in the Project Settings, this ROM will only be selected for the current project. If a ROM is selected, it will take precedence over the vanilla ROM defined in the [[Program Settings|Settings#ROM-path]] when LAMP is reading data or compiling the final ROM. 
+
+### Disassembly
+A different alternative would be to supply the path to an instance of the [M2RoS Disassembly](https://github.com/alex-west/M2RoS). By doing so, LAMP will  use the output ROM from the disassembly, which takes precedence over the vanilla ROM defined in the [[Program Settings|Settings#ROM-path]] reading data or compiling the final ROM. It expects the ROM at the path `DISASSEMBLYPATH\out\M2RoS.gb`. If LAMP does not find a ROM at that location, it will load the  vanilla ROM, defined in the [[Program Settings|Settings#ROM-path]].  
+
+By checking `Build assembly before compiling` LAMP will build the current state of the assembly files before using the ROM as a base. **IMPORTANT**:
+A `build.bat` file has to be present in the root of the path for this option to be enabled.  
+**Note**: LAMP will just execute the `build.bat`. The contents can be defined by the user.
+
+Before compiling, LAMP will check if a symbol file exists at the path `DISASSEMBLYPATH\out\M2RoS.sym`. If it does, LAMP can use the links written in that symbol file as offsets when compiling the ROM. This way adding or removing instructions from the disassembly does not affect LAMP's ability to compile the ROM and the result won't be broken, if data got moved.
 
 ### Tileset Usage
 LAMP allows the user to define [[Tilesets]]. If "Use direct graphical Offsets if possible" is checked, the game will ignore the defined Tilesets and use a direct offsets to graphics instead. Given the circumstance you might also need to manually select the correct metatile table, collision table and solidity indices. Checking "Use Tilesets if possible" will make the editor try and replace all these direct offsets with a Tileset reference. Due to the program still being in development some memory offsets may not get replaced with a Tileset selector. Some windows need to be reopened to update the interface.
 
-### Compiling
-Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking  `Optimise Object Data` optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, however, the game will not load the objects correctly unless the object loading code is slightly modified, this can be done manually or by checking `Fix vertical Object loading`.
+### Default Tile
+Whenever LAMP clears a tile based display, like under the [[Main Window|Main-Window#Clear]], it will use the tile ID set by this box.
 
-Under this tab you can also find a list with offsets. This list contains every location that LAMP will ever write data to. Changing an offset in that list changes the location that the data is written to. Experienced users should use this feature if code changes moved important data, which is then unknown to LAMP.
+### Compiling
+Metroid 2 stores objects in sets per screen. Due to the way it loads objects the game expects each empty screen to point to a unique empty set. Checking  `Optimise Object Data` optimises the used memory space by only storing one empty set and pointing to that set for each empty screen. Overall this allows for a lot more objects than in the original game and better memory usage. Unfortunately, the game will not load the objects correctly unless the object loading code is slightly modified, this can be done manually or by checking `Fix vertical Object loading`.
+
+If a path is given to a [M2RoS Disassembly](https://github.com/alex-west/M2RoS) at the [[Disassembly Path|Settings#Disassembly]] and a `build.bat` file exists at the given path the option to build that M2RoS Disassembly before compiling the ROM will be given. LAMP will execute the `build.bat` file, which can be modified to have the contents that the user desires.
