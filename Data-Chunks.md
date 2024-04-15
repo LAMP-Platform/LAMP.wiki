@@ -1,5 +1,22 @@
-LAMP does not modify the ROM directly. It stores all the user changes in multiple Project Files. Sometimes, however, LAMP can make binary changes that cannot be saved in a special Data Structure. This is where Data Chunks come into play. They are small chunks of raw binary data, which will have reading priority over the base ROM.
+# Data Chunks
 
-This is especially useful when LAMP is reading the tile graphics from the ROM. If any changes are done to the graphics through LAMP's built in Graphics Editor, it will save those changes as a Data Chunk. This Data Chunk will then always have reading priority over the ROM, which means that when LAMP tries to read the graphics again, it will read the changed graphics and not the unmodified version from the ROM.
+LAMP utilizes a unique system to manage modifications made to the ROM without altering the original ROM file. This system revolves around the use of "Data Chunks."
 
-***Unfinished***
+## Overview
+Instead of directly modifying the ROM, LAMP stores all changes made by the user in multiple project files. In certain situations, binary changes required by LAMP cannot be saved within these project files using conventional data structures. In these cases, LAMP employs Data ChunksLAMP employs Data Chunks..
+
+## What are Data Chunks?
+Data Chunks are small segments of raw binary data that store changes made to the ROM. They are designed to override the corresponding original data in the ROM when LAMP reads data for processing.
+
+### Priority and Functionality
+Data Chunks always have reading priority over the base ROM. This means that whenever LAMP accesses data that has been altered (such as tile graphics), it will retrieve the modified data from the Data Chunks rather than the original unmodified data from the ROM.
+
+### Use Case Example: Graphics Editing
+A practical example of where Data Chunks are essential is in graphic modifications. When changes to graphics are made using LAMP's built-in Graphics Editor:
+
+1. **Modification**: The user edits the tile graphics.
+2. **Storage**: These changes are saved as a Data Chunk.
+3. **Priority**: The Data Chunk then takes precedence over the original graphics in the ROM.
+4. **Access**: Upon subsequent access, LAMP reads the modified graphics from the Data Chunk instead of the ROM, ensuring that the latest changes are always displayed and used.
+
+*Note: This section will be expanded to include more detailed technical specifications in the future.*
