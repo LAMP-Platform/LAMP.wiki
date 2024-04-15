@@ -3,7 +3,6 @@
 
 Welcome to the LAMP Wiki, your comprehensive guide to the open-source tool designed for editing and hacking Metroid II: Return of Samus. From creating new projects to compiling your finished ROM hack, this documentation will guide you through using LAMP effectively.
 
-This Wiki will explain the process from creating a new project to compiling your finished hack.
 If, instead, you are interested in the inner workings of Metroid II: Return of Samus, you should read its Wiki page on [Metroid Construction](https://wiki.metroidconstruction.com/doku.php?id=return_of_samus).
 
 ## About LAMP
