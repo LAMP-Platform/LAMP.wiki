@@ -2,7 +2,7 @@
 This page will explain all the buttons and options available in the main LAMP editor window.
 
 After loading a project, LAMP will look similar to this:
-![](https://i.imgur.com/fzFjBJ4.png)
+![](https://i.imgur.com/dqWfX99.png)
 
 ## File
 The `File` button will bring up 4 more buttons: `New Project`, `Open Project`, `Save Project` and `Compile Rom`.
@@ -41,3 +41,10 @@ Alternatively, you can also toggle the Screen Outlines by pressing **F5**.
 Alternatively, you can also toggle the Duplicate Screen Outlines by pressing **F6**.
 
 * **Converter** will dock the [[HEX to DEC converter|Converter]] to the main editor window, right under the tileset display.
+
+## Clear
+The tile data of all the screens currently available in the area can be cleared by clicking on `Area`. 
+
+**IMPORTANT**: This action cannot be undone!
+
+The tile that will be used for clearing can be defined in the [[Project Settings|Settings#Default-Tile]].
