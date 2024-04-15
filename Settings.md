@@ -1,34 +1,30 @@
 # Program Settings
 
-The Program Settings are universal to LAMP. They are applied in every Project that you load.
+Program Settings in LAMP are universal and apply to every project loaded within the tool. These settings are typically saved at `C:\Users\User\AppData\Local\LAMP`.
 
-Program Settings are usually saved under `C:\Users\User\AppData\Local\LAMP`.
+To access the Program Settings, click on `Open the Program Settings` on the Recent Files screen or select `Options -> Program Settings` if a project is already loaded.
 
-You can open the Program Settings by clicking on `Open the Program Settings` on the Recent files screen or selecting
-`Options -> Program Settings` if a project is already loaded.
-Opening the Program Settings will show the following window:
+![Program Settings Window](https://i.imgur.com/E5tDVZh.png)
 
-![](https://i.imgur.com/E5tDVZh.png)
+## ROM Path
+LAMP compiles all changes from the project files into a new ROM without modifying the original Metroid 2 ROM. Because of this, you are only required to have one copy of a Metroid 2 ROM, rather than making a dedicated copy for each hack. `ROM Path` is the Path where LAMP will look for the Metroid 2: Return of Samus ROM.
 
-### ROM Path
-LAMP does not do any modifications to your Metroid 2 ROM, it will compile all the changes from the project files into a new ROM. Because of this, it is only required to have one copy of a Metroid 2 ROM, rather than making a dedicated copy for each hack. `ROM Path` is the Path where LAMP will look for the Metroid 2: Return of Samus ROM.
+It is recommended to use an unmodified ROM path. If you are starting a project from a ROM hack, initialize it with a vanilla ROM, and set a [project-specific ROM in the project settings](Settings#project-specific-rom). The correct checksum for an unmodified Metroid 2: Return of Samus ROM is `SHA1: 74A2FAD86B9A4C013149B1E214BC4600EFB1066D`.
 
-It is reccommended that you choose a path to an unmodified ROM. If you want to create a Project from the base of a ROMHack, you should still create the project with a vanilla ROM as a base and then set a [[project specific ROM in the project settings|Settings#project-specific-rom]].  
-An unmodified Metroid 2: Return of Samus ROM should have the following Checksum: `SHA1: 74A2FAD86B9A4C013149B1E214BC4600EFB1066D`!
+## HEX Indicator
+LAMP displays numbers primarily in [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) (HEX).
+The HEX Indicator setting allows users to select one of three common HEX indicators or none, which provides more visual space but may lead to confusion between HEX and Decimal (DEC) numbers.
 
-### HEX Indicator
-As with a lot of ROM Hacking tools, LAMP will display most of it's numbers in [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) (HEX).
-It is common to denote a HEX number with a pre- or suffix. With the HEX Indicator setting LAMP allows you to choose one of the three most common HEX indicators or none at all if preferred. Having no HEX indicator allows for more visual space for numbers but may lead to confusion between HEX and Decimal (DEC) numbers.
+## Offset Style
+Because of the Game Boy's hardware design, all ROM data must have addresses between `0x0000` and `0x7FFF`. To allow for more data being reached, Metroid 2 uses a [Memory Bank Controller](https://b13rg.github.io/Gameboy-Bank-Switching/), which hardcodes bank 0 to the address range of `0x0000` to `0x3FFF` (therefore, always being loaded), allowing additional banks to be swapped into the address range of `0x4000` to `0x7FFF`.
 
-### Offset Style
-Because of the Game Boy's hardware design, all ROM data must have addresses between `0x0000` and `0x7FFF`. To allow for more data being reached, Metroid 2 uses a [Memory Bank Controller](https://b13rg.github.io/Gameboy-Bank-Switching/), which hardcodes bank 0 to the address range of `0x0000` to `0x3FFF` (so it is always loaded), and allows another bank to be swapped into the address range of `0x4000` to `0x7FFF`. A bank can be thought of as a big bundle of data that can be swapped in and out.
+The Editor can display memory locations in two styles:
 
-When adressing specific memory locations the Editor allows you to choose which display style you prefer:
+- **Split Banks and Offsets**: Displays the Bank number followed by the internal Bank offset, e.g., `0x8, 0x69BC`.
+- **Use direct Offsets**: Displays a direct offset as if the banks are laid out sequentially, e.g., `229BC`.
 
-- "Split Banks and Offsets" will show the Bank number first and then the internal Bank offset. Example: `0x8, 0x69BC`.
-- "Use direct Offsets" will show a direct offset as if the banks are all laid out after each other. Example `229BC`.
-
-**IMPORTANT**: Both the HEX Indicator and the Offset Style are purely for the visual representation from the Editor. It does not matter what indicator you use for HEX numbers. **Every** number will be interpreted as hexadecimal. If two numbers get seperated by a comma, colon or semicolon it will be interpreted as `Bank, Offset` (Note: Not every input field allows for Banks. Usually this happens when you input something like a damage value and not a memory location!). After applying the change or reloading the window the values will automatically be formatted to the chosen preference.
+#### Note 
+The HEX Indicator and Offset Style settings affect only the visual representation in the Editor. All numbers are interpreted as hexadecimal. If two numbers get seperated by a comma, colon or semicolon it will be interpreted as `Bank, Offset` (Not every input field allows for Banks. Usually this happens when you input something like a damage value and not a memory location!). After applying the change or reloading the window the values will automatically be formatted to the chosen preference.
 
 ### Compilation
 Since LAMP released there has been a [full disassembly of Metroid II: Return of Samus](https://github.com/alex-west/M2RoS). This disassembly made it easier than ever to make direct code changes in the game. A downside of these changes are, that data gets moved around in the ROM and LAMP cannot detect these changes. Since LAMP will always take precedence over the data in the ROM, it will overwrite data at locations where it should not do. 
