@@ -1,4 +1,4 @@
-# LAMP ![LAMP Logo](https://camo.githubusercontent.com/8722de2d2666f3dcd81c1dab50d44fe5d600843a2c2a06c3bac009d8204e2685/68747470733a2f2f692e696d6775722e636f6d2f4755364f57624a2e706e67)
+# LAMP
 **Level Arranging Metroid (2) Program**
 
 Welcome to the LAMP Wiki, your comprehensive guide to the open-source tool designed for editing and hacking Metroid II: Return of Samus. From creating new projects to compiling your finished ROM hack, this documentation will guide you through using LAMP effectively.
