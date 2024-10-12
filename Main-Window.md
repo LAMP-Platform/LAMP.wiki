@@ -26,7 +26,7 @@ All the Editors that can be used in LAMP can also be found under the `Editors` b
 The `View` button will bring up 5 checkboxes: `Objects`, `Scroll Boundaries`, `Screen Outlines` and `Duplicate Screen Outlines` as well as `Converter`.
 Apart from `Converter`, each of these checkboxes toggles a specific part of the area view in the middle of the main editor window.
 
-(**Note:** a screen is 16x16 tiles or 256x256 pixels in width)
+(**Note:** a screen is 16x16 tiles or 256x256 pixels in size)
 
 * **Objects** are everything that the player interacts with, like enemies and items. The location of an object is displayed by a green circle. Objects can be moved and edited by clicking and dragging on them. More info can be found under [[Objects]].  
 Alternatively, you can also toggle the Object view by clicking the Object icon ![](https://i.imgur.com/bN0nPLW.png) or pressing **F3**.
