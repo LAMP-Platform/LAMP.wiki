@@ -3,7 +3,7 @@
 LAMP utilizes a unique system to manage modifications made to the ROM without altering the original ROM file. This system revolves around the use of "Data Chunks."
 
 ## Overview
-Instead of directly modifying the ROM, LAMP stores all changes made by the user in multiple project files. In certain situations, binary changes required by LAMP cannot be saved within these project files using conventional data structures. In these cases, LAMP employs Data ChunksLAMP employs Data Chunks..
+Instead of directly modifying the ROM, LAMP stores all changes made by the user in multiple project files. In certain situations, binary changes required by LAMP cannot be saved within these project files using conventional data structures. In these cases, LAMP employs Data Chunks.
 
 ## What are Data Chunks?
 Data Chunks are small segments of raw binary data that store changes made to the ROM. They are designed to override the corresponding original data in the ROM when LAMP reads data for processing.
